@@ -6,7 +6,7 @@
 # Hardware Platform
 * BeagleBoneBlack rev C3, with referring contents from [AELD-buildroot](https://github.com/cu-ecen-aeld/buildroot-assignments-base/tree/hw-beaglebone-black)
 # Open Source Projects Used
-* N/A
+* No open source project used, other than buildroot, aeld repositories.
 # Previously Discussed Content
 * Configure, build and deploy the Linux kernel using buildroot.
 * Git concepts used in the course to add packages and files to the system.
@@ -19,5 +19,8 @@
 # Source Code Organization
 * Buildroot Repository will be hosted at [Buildroot Repo Link](https://github.com/cu-ecen-aeld/final-project-Anup9401)
 * Application code will be hosted at [Apps Repo Link](https://github.com/Anup9401/bbb_apps)
+# Group Overview
+## Team project members: 
+* Anup9401
 # Schedule Page
 * [Schedule Page Link](https://github.com/users/Anup9401/projects/1/views/1)
