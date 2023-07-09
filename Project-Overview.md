@@ -1,0 +1,23 @@
+# **Overview**
+* In this project we will interface LED, switches and DC motor to BeagleBoneBlack. Here switches will control on/off state of the motors and LED gets toggled to indicate it. It is simple application that can provide a start for new users of BBB. Here the goal is to implement the ideas learned in aeld-course to check it in real hardware.
+![](https://github.com/cu-ecen-aeld/final-project-Anup9401/aeld.png)
+# Target Build System
+* Buildroot
+# Hardware Platform
+* BeagleBoneBlack rev C3, with referring contents from [AELD-buildroot](https://github.com/cu-ecen-aeld/buildroot-assignments-base/tree/hw-beaglebone-black)
+# Open Source Projects Used
+* N/A
+# Previously Discussed Content
+* Configure, build and deploy the Linux kernel using buildroot.
+* Git concepts used in the course to add packages and files to the system.
+* Use System Programming concepts to develop application software for Embedded Devices, including File I/O, Threading, Signals.
+* Books : Linux System Programming (2nd Edition), Mastering Embedded Linux Programming (2nd Edition)
+# New Content
+* N/A
+# Shared Material
+* Some of the assignment instructions used in the course.
+# Source Code Organization
+* Buildroot Repository will be hosted at [Buildroot Repo Link](https://github.com/cu-ecen-aeld/final-project-Anup9401)
+* Application code will be hosted at [Apps Repo Link](https://github.com/Anup9401/bbb_apps)
+# Schedule Page
+* [Schedule Page Link](https://github.com/users/Anup9401/projects/1/views/1)
