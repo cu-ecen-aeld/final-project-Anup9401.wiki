@@ -1,6 +1,6 @@
 # **Overview**
 * In this project we will interface LED, switches and DC motor to BeagleBoneBlack. Here switches will control on/off state of the motors and LED gets toggled to indicate it. It is simple application that can provide a start for new users of BBB. Here the goal is to implement the ideas learned in aeld-course to check it in real hardware.
-![](https://github.com/cu-ecen-aeld/final-project-Anup9401/aeld.png)
+![](https://github.com/cu-ecen-aeld/final-project-Anup9401/blob/main/aeld.png)
 # Target Build System
 * Buildroot
 # Hardware Platform
