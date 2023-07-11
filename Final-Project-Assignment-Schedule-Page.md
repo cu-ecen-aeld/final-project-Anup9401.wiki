@@ -12,7 +12,7 @@
 
 |Target Milestone|Status|Owner|Issue Link|
 | --- | --- | --- | --- |
-|Sprint1|❌|Anup9401|[Building buildroot image](https://github.com/Anup9401/bbb_apps/issues/1)|
+|Sprint1|➕|Anup9401|[Building buildroot image](https://github.com/Anup9401/bbb_apps/issues/1)|
 |Sprint1|🔴|Anup9401|[LED interfacing](https://github.com/Anup9401/bbb_apps/issues/2)|
 |Sprint2|🔴|Anup9401|[Push button interfacing](https://github.com/Anup9401/bbb_apps/issues/3)|
 |Sprint2|🔴|Anup9401|[LED Toggle with Push buttons](https://github.com/Anup9401/bbb_apps/issues/4)|
