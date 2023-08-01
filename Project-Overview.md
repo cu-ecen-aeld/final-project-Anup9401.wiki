@@ -1,5 +1,5 @@
 # **Overview**
-* In this project we will interface LED, switches and DC motor to BeagleBoneBlack. Here switches will control on/off state of the motors and LED gets toggled to indicate it. It is simple application that can provide a start for new users of BBB. Here the goal is to implement the ideas learned in aeld-course to check it in real hardware.
+* **System Monitoring Application** - In this project we will interface LED, switches and DC motor to BeagleBoneBlack. Here switches will control on/off state of the motors and LED gets toggled to indicate it. It is simple application that can provide a start for new users of BBB. Here the goal is to implement the ideas learned in aeld-course to check it in real hardware. AESD socket app will be modified and used to send the status of the motors to client.
 ![](https://github.com/cu-ecen-aeld/final-project-Anup9401/blob/main/aeld.png)
 # Target Build System
 * Buildroot
@@ -11,9 +11,11 @@
 * Configure, build and deploy the Linux kernel using buildroot.
 * Git concepts used in the course to add packages and files to the system.
 * Use System Programming concepts to develop application software for Embedded Devices, including File I/O, Threading, Signals.
-* Books : Linux System Programming (2nd Edition), Mastering Embedded Linux Programming (2nd Edition)
+* AESDCHAR Device Driver that was build during the assignment is used to store latest system status.
+* Books : Linux System Programming (2nd Edition), Mastering Embedded Linux Programming (2nd Edition), Linux Device Drivers
 # New Content
-* N/A
+* AESD Socket application is used along with the changes to accept a key from client to send the latest status of the system.
+* Client application for host PC is developed to connect with the BBB server app.
 # Shared Material
 * Some of the assignment instructions used in the course.
 # Source Code Organization
