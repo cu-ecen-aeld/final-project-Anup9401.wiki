@@ -21,8 +21,10 @@
 # Source Code Organization
 * Buildroot Repository will be hosted at [Buildroot Repo Link](https://github.com/cu-ecen-aeld/final-project-Anup9401)
 * Application code will be hosted at [Apps Repo Link](https://github.com/Anup9401/bbb_apps)
+* AESDCHAR Driver included from [AESDCHAR Repo Link](https://github.com/cu-ecen-aeld/assignments-3-and-later-Anup9401)
 # Group Overview
 ## Team project members: 
 * Anup9401
 # Schedule Page
 * [Schedule Page Link](https://github.com/users/Anup9401/projects/1/views/1)
+* [Project Backlog](https://github.com/cu-ecen-aeld/final-project-Anup9401/wiki/Final-Project-Assignment-Schedule-Page)
