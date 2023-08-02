@@ -14,5 +14,5 @@
 # Lessons Learned
 * The most important topics I learned from this project were:
    * To make an incremental progress to build a complete system.
-   * To resue the works done previously and modify them according to our requirements.
+   * To reuse the works done previously and modify them according to our requirements.
    * To keep track of pending works and re-scheduling them if needed.
