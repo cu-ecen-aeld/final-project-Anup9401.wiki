@@ -18,4 +18,4 @@
 |Sprint2|✔️|Anup9401|[LED Toggle with Push buttons](https://github.com/Anup9401/bbb_apps/issues/4)|
 |Sprint3|✔️|Anup9401|[DC Motor interfacing](https://github.com/Anup9401/bbb_apps/issues/5)|
 |Sprint3|✔️|Anup9401|[Control DC motor with Push buttons](https://github.com/Anup9401/bbb_apps/issues/6)|
-|Sprint3|➕|Anup9401|[Implement server app to know status of motors](https://github.com/Anup9401/bbb_apps/issues/7)|
+|Sprint3|✔️|Anup9401|[Implement server app to know status of motors](https://github.com/Anup9401/bbb_apps/issues/7)|
